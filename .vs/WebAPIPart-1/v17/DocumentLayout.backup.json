@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ascendion\\source\\repos\\HOME\\WebAPIPart-1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FEC49AAF-B644-4F38-99B3-3BE0484F9331}|WebAPIPart-1\\WebAPIPart-1.csproj|c:\\users\\ascendion\\source\\repos\\home\\webapipart-1\\webapipart-1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEC49AAF-B644-4F38-99B3-3BE0484F9331}|WebAPIPart-1\\WebAPIPart-1.csproj|solutionrelative:webapipart-1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEC49AAF-B644-4F38-99B3-3BE0484F9331}|WebAPIPart-1\\WebAPIPart-1.csproj|c:\\users\\ascendion\\source\\repos\\home\\webapipart-1\\webapipart-1\\services\\superheroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEC49AAF-B644-4F38-99B3-3BE0484F9331}|WebAPIPart-1\\WebAPIPart-1.csproj|solutionrelative:webapipart-1\\services\\superheroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEC49AAF-B644-4F38-99B3-3BE0484F9331}|WebAPIPart-1\\WebAPIPart-1.csproj|c:\\users\\ascendion\\source\\repos\\home\\webapipart-1\\webapipart-1\\services\\isuperheroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEC49AAF-B644-4F38-99B3-3BE0484F9331}|WebAPIPart-1\\WebAPIPart-1.csproj|solutionrelative:webapipart-1\\services\\isuperheroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEC49AAF-B644-4F38-99B3-3BE0484F9331}|WebAPIPart-1\\WebAPIPart-1.csproj|c:\\users\\ascendion\\source\\repos\\home\\webapipart-1\\webapipart-1\\controllers\\superherocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEC49AAF-B644-4F38-99B3-3BE0484F9331}|WebAPIPart-1\\WebAPIPart-1.csproj|solutionrelative:webapipart-1\\controllers\\superherocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEC49AAF-B644-4F38-99B3-3BE0484F9331}|WebAPIPart-1\\WebAPIPart-1.csproj|c:\\users\\ascendion\\source\\repos\\home\\webapipart-1\\webapipart-1\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEC49AAF-B644-4F38-99B3-3BE0484F9331}|WebAPIPart-1\\WebAPIPart-1.csproj|solutionrelative:webapipart-1\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEC49AAF-B644-4F38-99B3-3BE0484F9331}|WebAPIPart-1\\WebAPIPart-1.csproj|c:\\users\\ascendion\\source\\repos\\home\\webapipart-1\\webapipart-1\\models\\superheros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEC49AAF-B644-4F38-99B3-3BE0484F9331}|WebAPIPart-1\\WebAPIPart-1.csproj|solutionrelative:webapipart-1\\models\\superheros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ascendion\\source\\repos\\HOME\\WebAPIPart-1\\WebAPIPart-1\\Program.cs",
+              "RelativeDocumentMoniker": "WebAPIPart-1\\Program.cs",
+              "ToolTip": "C:\\Users\\Ascendion\\source\\repos\\HOME\\WebAPIPart-1\\WebAPIPart-1\\Program.cs*",
+              "RelativeToolTip": "WebAPIPart-1\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T16:53:23.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SuperHeroService.cs",
+              "DocumentMoniker": "C:\\Users\\Ascendion\\source\\repos\\HOME\\WebAPIPart-1\\WebAPIPart-1\\Services\\SuperHeroService.cs",
+              "RelativeDocumentMoniker": "WebAPIPart-1\\Services\\SuperHeroService.cs",
+              "ToolTip": "C:\\Users\\Ascendion\\source\\repos\\HOME\\WebAPIPart-1\\WebAPIPart-1\\Services\\SuperHeroService.cs",
+              "RelativeToolTip": "WebAPIPart-1\\Services\\SuperHeroService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAA3wCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T11:30:44.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ISuperHeroService.cs",
+              "DocumentMoniker": "C:\\Users\\Ascendion\\source\\repos\\HOME\\WebAPIPart-1\\WebAPIPart-1\\Services\\ISuperHeroService.cs",
+              "RelativeDocumentMoniker": "WebAPIPart-1\\Services\\ISuperHeroService.cs",
+              "ToolTip": "C:\\Users\\Ascendion\\source\\repos\\HOME\\WebAPIPart-1\\WebAPIPart-1\\Services\\ISuperHeroService.cs",
+              "RelativeToolTip": "WebAPIPart-1\\Services\\ISuperHeroService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T11:03:23.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SuperHeroController.cs",
+              "DocumentMoniker": "C:\\Users\\Ascendion\\source\\repos\\HOME\\WebAPIPart-1\\WebAPIPart-1\\Controllers\\SuperHeroController.cs",
+              "RelativeDocumentMoniker": "WebAPIPart-1\\Controllers\\SuperHeroController.cs",
+              "ToolTip": "C:\\Users\\Ascendion\\source\\repos\\HOME\\WebAPIPart-1\\WebAPIPart-1\\Controllers\\SuperHeroController.cs",
+              "RelativeToolTip": "WebAPIPart-1\\Controllers\\SuperHeroController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAYwDYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T05:44:43.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SuperHeros.cs",
+              "DocumentMoniker": "C:\\Users\\Ascendion\\source\\repos\\HOME\\WebAPIPart-1\\WebAPIPart-1\\Models\\SuperHeros.cs",
+              "RelativeDocumentMoniker": "WebAPIPart-1\\Models\\SuperHeros.cs",
+              "ToolTip": "C:\\Users\\Ascendion\\source\\repos\\HOME\\WebAPIPart-1\\WebAPIPart-1\\Models\\SuperHeros.cs",
+              "RelativeToolTip": "WebAPIPart-1\\Models\\SuperHeros.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T05:42:16.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Ascendion\\source\\repos\\HOME\\WebAPIPart-1\\WebAPIPart-1\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "WebAPIPart-1\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Ascendion\\source\\repos\\HOME\\WebAPIPart-1\\WebAPIPart-1\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "WebAPIPart-1\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T12:02:14.567Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
